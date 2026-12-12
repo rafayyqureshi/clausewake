@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Clausewake · Rafay Qureshi</title>
+    <meta
+      name="description"
+      content="Paste two versions of a policy. Follow a promise across edits and catch changed deadlines, amounts or reversals."
+    />
+    <link rel="stylesheet" href="desk.css" />
+  </head>
+  <body style="--hi: #b0edaa">
+    <header>
+      <a class="brand" href="./"><i></i>Clausewake</a>
+      <nav>
+        <a class="repo" href="https://github.com/rafayyqureshi/clausewake"
+          >GitHub ↗︎</a
+        ><a href="lab.html">Ask documents ↗︎</a>
+      </nav>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <div class="k">N° 02 &nbsp; / &nbsp; Revision alignment</div>
+          <h1>Catch a quiet rewrite.</h1>
+        </div>
+        <p>
+          Paste two versions of a policy. Follow a promise across edits and
+          catch changed deadlines, amounts or reversals.
+        </p>
+      </div>
+      <div class="desk">
+        <section class="scene">
+          <div class="meta">
+            <span id="title"></span
+            ><output aria-live="polite" id="status"></output>
+          </div>
+          <div class="display">
+            <canvas
+              id="stage"
+              width="960"
+              height="500"
+              aria-label="Revision alignment visualization"
+            ></canvas>
+            <div id="extra"></div>
+          </div>
+          <div class="tools" id="tools"></div>
+        </section>
+        <aside class="ctrl" id="ctrl"></aside>
+      </div>
+      <details>
+        <summary>How it works &amp; limitations</summary>
+        <p>
+          A weighted match on normalized word sets pairs clauses across both
+          drafts. Numbers and polarity are checked separately. Review suggested
+          pairs yourself. This heuristic can miss paraphrases and cannot
+          establish contractual meaning.
+        </p>
+        <br /><a
+          href="https://github.com/rafayyqureshi/clausewake/blob/main/GUIDE.md"
+          style="color: #b0edaa"
+          >Read the ask documents guide ↗︎</a
+        >
+      </details>
+    </main>
+    <footer>
+      <a href="https://github.com/rafayyqureshi">Rafay Qureshi ↗︎</a
+      ><span>Local processing · No API key</span
+      ><a href="https://github.com/rafayyqureshi/clausewake">Source code ↗︎</a>
+    </footer>
+    <script src="retrieval.js"></script>
+    <script src="core.js"></script>
+    <script src="desk.js"></script>
+    <script src="tool.js"></script>
+  </body>
+</html>

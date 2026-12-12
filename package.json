@@ -1,0 +1,12 @@
+{
+  "name": "clausewake",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paste two versions of a policy. Follow a promise across edits and catch changed deadlines, amounts or reversals.",
+  "scripts": {
+    "test": "node --test tests/retrieval.test.cjs tests/experiment.test.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

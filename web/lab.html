@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#153e34" />
+    <title>Marginalia · Research workspace</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body spellcheck="false">
+    <header>
+      <div class="wrap mast">
+        <a class="brand" href="#research" aria-label="Marginalia research">
+          <svg
+            width="36"
+            height="36"
+            viewBox="0 0 40 40"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M3 12v19c7-1 11 0 17 4 5-4 10-5 17-4V12l-4 1m-26 0-4-1M20 35V17M8 8v18c4 0 8 2 12 6 4-4 8-6 12-6V8M20 21l-6-5m6 0 5-6"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M20 18c-1-7 1-13 10-15 0 7-4 12-10 15ZM18 20c-6-.2-8-5-8-10 6 1 8 5 8 10Z"
+              fill="currentColor"
+            />
+          </svg>
+          Marginalia
+        </a>
+        <nav>
+          <a href="#research" id="researchTab">Workspace</a
+          ><a href="#evaluation" id="evaluationTab">Evaluation</a>
+        </nav>
+        <div class="tools">
+          <button
+            class="plain"
+            data-action="library"
+            aria-label="Source library"
+          >
+            <i data-icon="library"></i><span>Library</span
+            ><b id="fileCount"></b>
+          </button>
+          <button class="green" data-action="import">
+            <i data-icon="plus"></i> Add source
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="research">
+        <div class="banner">
+          <canvas
+            id="hills"
+            width="1400"
+            height="490"
+            aria-hidden="true"
+          ></canvas>
+          <div class="wrap">
+            <div class="questionBox">
+              <h1>Ask your sources</h1>
+              <form id="ask">
+                <i data-icon="search"></i
+                ><input
+                  type="text"
+                  id="query"
+                  aria-label="Research question"
+                  placeholder="Ask a question about your sources…"
+                  maxlength="280"
+                  required
+                  autocomplete="off"
+                /><button>Search</button>
+              </form>
+              <div class="try" id="suggestions"></div>
+            </div>
+          </div>
+        </div>
+        <div class="wrap work">
+          <section id="result" aria-live="polite"></section>
+          <section
+            class="reader"
+            id="reader"
+            aria-label="Source reader"
+          ></section>
+        </div>
+      </section>
+      <section class="wrap" id="evaluation" hidden></section>
+    </main>
+    <footer class="wrap">
+      <span
+        ><i data-icon="shield-check"></i> Local session · Files stay in this
+        tab</span
+      ><span id="indexStats"></span
+      ><button data-action="method">
+        How ranking works <i data-icon="circle-help"></i>
+      </button>
+    </footer>
+    <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+    <div role="status" class="notice" id="notice" hidden></div>
+    <script src="icons.js"></script>
+    <script src="collection.js"></script>
+    <script src="retrieval.js"></script>
+    <script src="art.js"></script>
+    <script src="app.js"></script>
+  <div style="text-align:center;padding:24px;font:14px sans-serif"><a href="./" style="color:inherit">← Back to Clausewake</a></div></body>
+</html>
