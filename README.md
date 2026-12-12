@@ -2,7 +2,7 @@
  
 **Catch a quiet rewrite.** Paste two versions of a policy. Follow a promise across edits and catch changed deadlines, amounts or reversals.
 
-[Technical notes](GUIDE.md) · [Release notes](RELEASE.md)
+[Live demo](https://clausewake-rafay.netlify.app/) · [Technical notes](GUIDE.md) · [Release notes](RELEASE.md)
 
 ![Clausewake workspace](preview.webp)
 
